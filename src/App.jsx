@@ -1,11 +1,12 @@
 import { useState } from 'react'
 // import Buttons from './Buttons'
-import SearchBox from './SearchBox';
+
+import WeatherApp from './WeatherApp';
 
 function App() {
   return (
     <>
-    <SearchBox />
+      <WeatherApp />
     </>
   )
 }
